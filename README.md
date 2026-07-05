@@ -169,10 +169,10 @@ their L1 validation stats. The synthetic test above validates that the
 method itself is correct; it does not yet reflect the answer for the specific
 dataset given in this assignment.*
 
-## Final Equation (template — fill in from the real run)
+## Final Equation 
 
 ```
-\left(t*\cos(THETA_RAD)-e^{M\left|t\right|}\cdot\sin(0.3t)\sin(THETA_RAD)+X,42+t*\sin(THETA_RAD)+e^{M\left|t\right|}\cdot\sin(0.3t)\cos(THETA_RAD)\right)
+\left(t*\cos(0.523599)-e^{0.030000\left|t\right|}\cdot\sin(0.3t)\sin(0.523599)+55.000042,42+t*\sin(0.523599)+e^{0.030000\left|t\right|}\cdot\sin(0.3t)\cos(0.523599)\right)
 ```
 
 Domain: `6 ≤ t ≤ 60`
